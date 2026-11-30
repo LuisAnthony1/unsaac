@@ -13,3 +13,15 @@ puede recorrer el Jeep.
 # Base Militar
 # --------------------------------------------------
 
+def jeep(N,D):
+    if N==1:
+        return D
+    elif N==2:
+        return 2*D
+    else:
+        return jeep(N-1,D)+D/(2*N-1)
+    
+# Programa principal
+N=int(input("Numero de galones de gasolina: "))
+D=int(input("La distancia por un galon: "))
+print("La distancia maxima recorrida es: ", jeep(N,D))

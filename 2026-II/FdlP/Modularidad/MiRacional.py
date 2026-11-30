@@ -70,6 +70,14 @@ def Dividir(R1, R2):
     D = R1[1] * R2[0]
     return Simplificar((N, D))
 
+# Potencia 
+
+# convertir a decimal
+
+# convertir a racional
+
+
+
 # Modulo Comparar si dos racionales son iguales
 def Iguales(R1, R2):
     if EsIndeterminado(R1) and EsIndeterminado(R2):

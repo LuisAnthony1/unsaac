@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "practicos": {
+    "Ejercicios de Recursividad Aplicados.pdf": {
+      "estado": "pendiente",
+      "notas": "",
+      "resaltados": [],
+      "progreso": {
+        "paginaMaxima": 1,
+        "totalPaginas": 1
+      }
+    }
+  }
+}
