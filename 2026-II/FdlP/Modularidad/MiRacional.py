@@ -71,6 +71,12 @@ def Dividir(R1, R2):
     return Simplificar((N, D))
 
 # Potencia 
+def Potencia(R1,e):
+    if EsIndeterminado(R1) or EsIndeterminado(R2):
+            return (0, 0)
+    N = R1[0]**e
+    D = R1[1]**e
+    return (N,D)
 
 # convertir a decimal
 
