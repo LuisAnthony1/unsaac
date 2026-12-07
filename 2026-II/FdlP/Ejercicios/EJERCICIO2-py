@@ -1,0 +1,16 @@
+user=(input("USUARIO: "))
+passw=int(input("DIGITE SU CONTRASEÑA: "))
+
+if user== "admin":
+    if passw==1234:
+        print("bienbenido 'AMO'")
+    else:
+        print("la contraseña es invalida")
+else:
+    print("usuario invalido")
+        
+
+    
+
+          
+  
