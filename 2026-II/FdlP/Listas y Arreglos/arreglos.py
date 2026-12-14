@@ -85,25 +85,6 @@ def promedioLista(L):
         k+=1
     return suma/len(L)
 
-# norma de un arreglo
-def norma(L):
-    norma=0
-    k=0
-    while k<len(L):
-        norma+=L[k]**2
-        k+=1
-    return norma**(1/2)
-
-# frecuencia de un arreglo
-def frecuencia(L):
-    frecuencia={}
-    for elemento in L:
-        if elemento in frecuencia:
-            frecuencia[elemento]+=1
-        else:
-            frecuencia[elemento] = 1
-    return frecuencia
-
 # mayor y menor de una lista
 def mayorMenor(L):
     if not L:
