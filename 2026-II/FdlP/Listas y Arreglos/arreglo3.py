@@ -83,6 +83,22 @@ def sumarArreglo(N,L):
         k+=1
     return suma
 
+def promedio(L,N):
+    suma=0
+    k=0
+    while k<N:
+        suma+=L[k]
+        k+=1
+    return suma/N
+
+def promedioredondeado(L,N):
+    suma=0
+    k=0
+    while k<N:
+        suma+=L[k]
+        k+=1
+    return round(suma/N)
+
 def elMayorValor(L,N):
     mayor=L[0]
     k=0
@@ -104,13 +120,99 @@ def elMayorValor(L,N):
         k+=1
     return mayor,ubicacion
 
+def busquedaSecuencial(A,N,X):
+    Mensaje="No esta"
+    k=0
+    while k<N:
+        if A[k]==X:
+            Mensaje="Si esta"
+        k+=1
+    return Mensaje
+
+def busquedaSecuencial1(A,N,X):
+    Mensaje=False
+    k=0
+    while k<N:
+        if A[k]==X:
+            Mensaje=True
+        k+=1
+    return Mensaje
+
+def busquedaSecuencial2(A,N,X):
+    poscision=-1
+    k=0
+    while k<N:
+        if A[k]==X:
+            poscision=k+1
+        k+=1
+    return poscision
+
+def contadorDeMayoresAlPromedio(A,N,promedio):
+    contadorDeMayores=0
+    k=0
+    while k<N:
+        if promedio<A[k]:
+            contadorDeMayores+=1
+        k+=1
+    return contadorDeMayores
+
+def contadorDeMenoresAlPromedio(A,N,promedio):
+    contadorDeMenores=0
+    k=0
+    while k<N:
+        if promedio>A[k]:
+            contadorDeMenores+=1
+        k+=1
+    return contadorDeMenores
+
+def contadorDeIgualesAlPromedio(A,N,promedio):
+    contadorDeIguales=0
+    k=0
+    while k<N:
+        if promedio==A[k]:
+            contadorDeIguales+=1
+        k+=1
+    return contadorDeIguales
+
 # PROGRAMA PRINCIPAL
-N = int(input("Numero de elementos del arreglo: "))
-ValorMinimo = int(input("Valor minimo: "))
-ValorMaximo = int(input("Valor maximo: "))
-A= generarArregloIntervalo(N,ValorMinimo,ValorMaximo)
+N = 20
+ValorMinimo = -50
+ValorMaximo = 50
+A = generarArregloIntervalo(N,ValorMinimo,ValorMaximo)
 escribirArreglo(A,N)
-print("La suma es ",sumarArreglo(N,A))
-valorMayor,posicion=elMayorValor(A,N)
-print("El mayor elemento del arreglo es:",valorMayor)
-print("En la posicion",posicion)
+promediodesimal = promedio(A,N)
+promedioRedondeado = promedioredondeado(A,N)
+print("Promedio desimal",promediodesimal)
+print("Promedio entero",promedioRedondeado)
+mayores = contadorDeMayoresAlPromedio(A,N,promedioRedondeado)
+menores = contadorDeMenoresAlPromedio(A,N,promedioRedondeado)
+iguales = contadorDeIgualesAlPromedio(A,N,promedioRedondeado)
+print("mayores =",mayores,"menores =",menores,"Iguales =",iguales )
+print()
+if mayores > menores:
+    if mayores > iguales:
+        print("Mayor cantidad: mayores", mayores)
+    else:
+        if mayores == iguales:
+            print("Empate entre mayores e iguales:", mayores)
+        else:
+            print("Mayor cantidad: iguales", iguales)
+else:
+    if menores > mayores:
+        if menores > iguales:
+            print("Mayor cantidad: menores", menores)
+        else:
+            if menores == iguales:
+                print("Empate entre menores e iguales:", menores)
+            else:
+                print("Mayor cantidad: iguales", iguales)
+    else:
+        # Aquí mayores == menores
+        if mayores > iguales:
+            print("Empate entre mayores y menores:", mayores)
+        else:
+            if mayores < iguales:
+                print("Mayor cantidad: iguales", iguales)
+            else:
+                print("Triple empate entre mayores, menores e iguales:", mayores)
+print()
