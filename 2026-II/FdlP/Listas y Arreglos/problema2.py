@@ -190,6 +190,20 @@ def contarValores(N,A):
         k+=1
     return positivos,negativos,cero
 
+#falta implementar
+def generarArregloIntervaloSinDuplicados(N,vmin,vmax):
+    A = [0]*100
+    K = 0
+    while K<N:
+        A[K] = random.randint(vmin,vmax)
+        K += 1
+    return A
+
+def interseccionArreglos(N,A,M,B):
+    interseccion=[]
+    return
+    
+
 # PROGRAMA PRINCIPAL
 N = 20
 ValorMinimo = -50
