@@ -1,0 +1,3 @@
+Modo Clásico - Intentos: 3 - Promedio: 3i - Fecha: 20/12/2026 19:14:27 - Rango: 12-20
+Modo Contrarreloj - Intentos: 7 - Promedio: 12s - Fecha: 20/12/2026 19:15:06 - Rango: 1-100
+Modo Desafío - Intentos: 1 - Promedio: 1i - Fecha: 20/12/2026 19:15:25 - Rango: 1-100
