@@ -31,7 +31,7 @@ O_CREAT_APPEND   equ 0x441              ; O_WRONLY | O_CREAT | O_APPEND
 PERMISOS         equ 420                ; 0644
 ZONA_HORARIA     equ -18000             ; Perú UTC-5
 
-GUARDAR_DERROTAS equ 0                  ; 1 = también registra partidas perdidas
+GUARDAR_DERROTAS equ 1                  ; 1 = también registra partidas perdidas
 
 INBUF_TAM        equ 512
 LINEA_TAM        equ 64
@@ -1187,7 +1187,7 @@ leer_numero:
     jb .fin_digitos
     cmp dl, '9'
     ja .fin_digitos
-    cmp ecx, 9
+    cmp ecx, 18
     jae .error
     imul rax, rax, 10
     sub edx, '0'
